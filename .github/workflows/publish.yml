@@ -46,9 +46,5 @@ jobs:
             --source-dir=src \
             --api-key="${FIREFOX_JWT_ISSUER}" \
             --api-secret="${FIREFOX_JWT_SECRET}" \
-            --channel=listed
-
-      - name: Upload signed XPI as release asset
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release upload ${{ github.ref_name }} web-ext-artifacts/*.xpi
+            --channel=listed \
+            --approval-timeout=0
