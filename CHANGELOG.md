@@ -3,6 +3,13 @@
 All notable changes to Geething are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [0.10.3](https://github.com/bartekmp/geething/compare/geething-v0.10.2...geething-v0.10.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* **auth:** rebuild with rotated OAuth client secret ([2b77335](https://github.com/bartekmp/geething/commit/2b77335644c86967c78df6022480ee69abc20bfa))
+
 ## [0.10.2](https://github.com/bartekmp/geething/compare/geething-v0.10.1...geething-v0.10.2) (2026-07-03)
 
 
